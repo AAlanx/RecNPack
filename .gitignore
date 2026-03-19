@@ -1,0 +1,6 @@
+# Don't accidentally commit build artifacts — those go in GitHub Releases, not git
+*.exe
+*.blockmap
+*.zip
+*.dmg
+*.AppImage
